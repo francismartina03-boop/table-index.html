@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lists and Tables</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 8px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Unordered List -->
+  <h2>Shopping List</h2>
+  <ul>
+    <li>Milk</li>
+    <li>Eggs</li>
+    <li>Bread</li>
+  </ul>
+
+  <!-- Ordered List -->
+  <h2>Steps to Make Breakfast</h2>
+  <ol>
+    <li>Wake up</li>
+    <li>Brush teeth</li>
+    <li>Have breakfast</li>
+  </ol>
+
+  <!-- Nested List -->
+  <h2>Recipe: Pancakes</h2>
+  <ul>
+    <li>Ingredients
+      <ul>
+        <li>Flour</li>
+        <li>Eggs</li>
+        <li>Milk</li>
+      </ul>
+    </li>
+    <li>Instructions
+      <ol>
+        <li>Mix ingredients</li>
+        <li>Heat pan</li>
+        <li>Cook pancakes</li>
+      </ol>
+    </li>
+  </ul>
+
+  <!-- Table -->
+  <h2>Student Grades</h2>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Subject</th>
+      <th>Grade</th>
+    </tr>
+    <tr>
+      <td>John</td>
+      <td>Math</td>
+      <td>A</td>
+    </tr>
+    <tr>
+      <td>Jane</td>
+      <td>Science</td>
+      <td>B</td>
+    </tr>
+    <tr>
+      <td colspan="3">Average Grade: B+</td>
+    </tr>
+  </table>
+
+  <!-- Table with Rowspan -->
+  <h2>Student Information</h2>
+  <table>
+    <tr>
+      <th>Name</th>
+      <td>John</td>
+    </tr>
+    <tr>
+      <th rowspan="2">Phone</th>
+      <td>123-4567</td>
+    </tr>
+    <tr>
+      <td>890-1234</td>
+    </tr>
+  </table>
+
+</body>
+</html>
